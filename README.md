@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ForensicAI Platform
 
 > **Explainable AI-Based Social Media and Messaging Application Forensics**  
@@ -46,3 +47,6 @@ start_project.bat
 | [API_DOCUMENTATION.md](documentation/API_DOCUMENTATION.md) | Complete REST API reference |
 | [USER_GUIDE.md](documentation/USER_GUIDE.md) | Step-by-step user instructions |
 | [TESTING_REPORT.md](documentation/TESTING_REPORT.md) | Test cases & known limitations |
+=======
+# Digital-Forensics
+>>>>>>> 8363866c289c6fbd328832d11e764251d85dda1b
