@@ -1,0 +1,34 @@
+﻿{
+  "case_id": "DEMO-001",
+  "platform": "Synthetic Messaging Dataset",
+  "messages": [
+    {
+      "message_id": "MSG001",
+      "sender": "employee01",
+      "receiver": "employee02",
+      "timestamp": "2026-11-10T09:30:00Z",
+      "message": "Please review the project document."
+    },
+    {
+      "message_id": "MSG002",
+      "sender": "employee02",
+      "receiver": "employee01",
+      "timestamp": "2026-11-10T09:35:00Z",
+      "message": "I will review it today."
+    },
+    {
+      "message_id": "MSG003",
+      "sender": "employee01",
+      "receiver": "employee03",
+      "timestamp": "2026-11-10T10:15:00Z",
+      "message": "The meeting is scheduled for tomorrow."
+    },
+    {
+      "message_id": "MSG004",
+      "sender": "employee03",
+      "receiver": "employee01",
+      "timestamp": "2026-11-10T10:20:00Z",
+      "message": "Received. Thank you."
+    }
+  ]
+}
